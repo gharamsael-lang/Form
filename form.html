@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dynamic Form</title>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Dynamic Form</h1>
+    <form id="user">
+        <label for="name">First Name:</label><br>
+        <input type="text" id="name" required><br><br>
+
+        <label for="phoneNumber">Phone Number:</label><br>
+        <input type="number" id="phoneNumber" required><br><br>
+
+        <label for="date">Date:</label><br>
+        <input type="date" value="2026-11-10" id="date" required><br><br>
+
+        <label for="file">Select File:</label><br>
+        <input type="file" id="file"><br><br>
+
+        <label for="myVideo">Video:</label><br>
+        <input type="file" id="myVideo" accept="video/*"><br><br>
+
+        <label for="myAudio">Audio:</label><br>
+        <input type="file" id="myAudio" accept="audio/*"><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <p id="message" style="color: green; font-weight: bold;"></p>
+    
+    <!-- مكان عرض البيانات المدخلة -->
+    <div id="output"></div>
+</body>
+</html>
